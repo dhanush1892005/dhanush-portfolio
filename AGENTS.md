@@ -28,3 +28,12 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio copy and links live in `src/lib/portfolio-data.ts`; sections only render it. Why: one place to update facts, and no invented content in components.
+- A project or resume link that is `null` renders an inactive button, never a placeholder URL. Why: the owner forbids made-up links.
+- Section components live in `src/components/portfolio/`, one per section, composed in `src/routes/index.tsx`; scroll animations go through `Reveal`/`Timeline`. Why: consistent motion and reduced-motion handling via `MotionConfig`.
+- Colors, gradients, glass cards and keyframes are tokens/utilities in `src/styles.css` (dark-only theme defined in `:root`). Why: no hard-coded colors in components.
+- The contact form validates with `contactSchema` (`src/lib/contact.ts`) on both sides and saves through `sendContactMessage`; show success only when it returns `ok: true`. Why: no fake success messages.
+- Uploaded media (resume, portrait) are Lovable asset pointers in `src/assets/*.asset.json`. Why: keeps binaries out of the repo.
