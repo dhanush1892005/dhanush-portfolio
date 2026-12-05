@@ -1,5 +1,3 @@
-import resumeAsset from "@/assets/resume.pdf.asset.json";
-
 // All content comes from Dhanush's resume. Never add facts, metrics, dates or links he did not give.
 
 export const profile = {
@@ -15,7 +13,9 @@ export const profile = {
   phoneHref: "tel:+919014318189",
   github: "https://github.com/dhanush1892005",
   linkedin: "https://www.linkedin.com/in/sivasaidhanush/",
-  resumeUrl: resumeAsset.url,
+  // Served from public/ so they load on any host, not only on Lovable.
+  portraitUrl: "/dhanush-portrait.webp",
+  resumeUrl: "/Siva-Sai-Dhanush-Bandi-Resume.pdf",
 } as const;
 
 export const navItems = [

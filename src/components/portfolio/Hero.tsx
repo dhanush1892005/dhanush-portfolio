@@ -3,7 +3,6 @@ import { ArrowRight, Braces, Cpu, MessageCircle, Terminal } from "lucide-react";
 import { useRef, type PointerEvent } from "react";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
 
-import portraitAsset from "@/assets/portrait.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { profile } from "@/lib/portfolio-data";
 
@@ -166,7 +165,7 @@ export function Hero() {
           <div className="gradient-border relative aspect-square rounded-full p-2">
             <div className="size-full overflow-hidden rounded-full border border-border bg-surface">
               <img
-                src={portraitAsset.url}
+                src={profile.portraitUrl}
                 alt="Portrait of Siva Sai Dhanush Bandi"
                 width={900}
                 height={900}

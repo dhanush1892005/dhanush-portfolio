@@ -36,4 +36,4 @@ use the editor.
 - Section components live in `src/components/portfolio/`, one per section, composed in `src/routes/index.tsx`; scroll animations go through `Reveal`/`Timeline`. Why: consistent motion and reduced-motion handling via `MotionConfig`.
 - Colors, gradients, glass cards and keyframes are tokens/utilities in `src/styles.css` (dark-only theme defined in `:root`). Why: no hard-coded colors in components.
 - The contact form validates with `contactSchema` (`src/lib/contact.ts`) on both sides and saves through `sendContactMessage`; show success only when it returns `ok: true`. Why: no fake success messages.
-- Uploaded media (resume, portrait) are Lovable asset pointers in `src/assets/*.asset.json`. Why: keeps binaries out of the repo.
+- Media the site shows (resume, portrait) are real files in `public/`, referenced by root paths from `src/lib/portfolio-data.ts`; do not reference `/__l5e/` asset pointer URLs. Why: the site is also deployed on Vercel, where Lovable asset URLs do not exist.
