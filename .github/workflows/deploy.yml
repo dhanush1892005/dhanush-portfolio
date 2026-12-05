@@ -31,8 +31,6 @@ jobs:
 
       - name: Build portfolio
         run: bun run build
-        env:
-          NITRO_PRESET: github_pages
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
@@ -45,7 +43,9 @@ jobs:
 
     environment:
       name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Deploy to GitHub Pages
+        id: deployment
         uses: actions/deploy-pages@v4
