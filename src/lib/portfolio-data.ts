@@ -14,8 +14,8 @@ export const profile = {
   github: "https://github.com/dhanush1892005",
   linkedin: "https://www.linkedin.com/in/sivasaidhanush/",
   // Served from public/ so they load on any host, not only on Lovable.
-  portraitUrl: "/dhanush-portrait.webp",
-  resumeUrl: "/Siva-Sai-Dhanush-Bandi-Resume.pdf",
+portraitUrl: `${import.meta.env.BASE_URL}dhanush-portrait.webp`,
+resumeUrl: "/Siva-Sai-Dhanush-Bandi-Resume.pdf",
 } as const;
 
 export const navItems = [
