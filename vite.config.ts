@@ -10,18 +10,18 @@ export default defineConfig({
 
   tanstackStart: {
     server: { entry: "server" },
+
+    // Disable the conflicting Lovable/TanStack prerender step
     prerender: {
-      enabled: true,
-      crawlLinks: true,
+      enabled: false,
     },
   },
 
   nitro: {
+    preset: "github-pages",
     prerender: {
       crawlLinks: true,
       routes: ["/"],
     },
   },
 });
-
-
